@@ -1233,7 +1233,7 @@
           <tr><th>Tool</th><th class="c">Full-Time<br>Faculty</th><th class="c">Adjunct<br>Faculty</th><th class="c">1Ls</th><th class="c">2L&nbsp;/&nbsp;3L&nbsp;/&nbsp;LLM</th><th class="c">Staff</th><th>Use case</th></tr>
         </thead>
         <tbody>
-          <tr><th><a href="#card-pennchat" style="color:var(--navy);">PennChat</a></th><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td>Secure chat access to Claude and GPT models; approved for most University data. No web search.</td></tr>
+          <tr><th><a href="#card-pennchat" style="color:var(--navy);">PennChat</a></th><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td>Secure chat access to Claude and GPT models; approved for most University data. Includes web search.</td></tr>
           <tr><th><a href="#card-claude" style="color:var(--navy);">Claude.ai</a></th><td class="c"><span class="glyph-lg">◆</span></td><td class="c">—</td><td class="c">✓</td><td class="c">—</td><td class="c"><span class="glyph-lg">◆</span></td><td>General chat, drafting, and summarizing; customizable via skills and plugins. Anthropic models. Two options for faculty: Penn Enterprise Claude ordered through ITS with research funds (Standard $16/mo, Premium $50/mo; fiscal-year commitment; provisioned for 1Ls) or personal Pro/Max plans funded via research accounts. Staff licenses via departmental funds.</td></tr>
           <tr><th><a href="#card-chatgpt" style="color:var(--navy);">ChatGPT</a></th><td class="c"><span class="glyph-lg">◆</span></td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td class="c"><span class="glyph-lg">◆</span></td><td>General chat, drafting, web search, and data analysis; customizable via custom GPTs. OpenAI models. On the same footing as Claude: two options for faculty &mdash; Penn Enterprise (ChatGPT EDU) ordered through ITS with research funds, or personal Plus/Pro plans funded via research accounts. Staff licenses via departmental funds.</td></tr>
           <tr><th><a href="#card-claude-code" style="color:var(--navy);">Claude Code</a></th><td class="c"><span class="glyph-lg">◆</span></td><td class="c">—</td><td class="c">✓</td><td class="c">—</td><td class="c"><span class="glyph-lg">◆</span></td><td>Agentic coding and file workflows; most powerful (but least intuitive) way to access AI models; highly customizable. Included in Penn Enterprise Claude (with $50/wk Standard or $250/wk Premium API allowance) by request through ITS; provisioned for 1Ls.</td></tr>
@@ -1298,10 +1298,10 @@
           <span class="mode-badge mode-everyday">Everyday AI</span>
         </div>
         <p>Penn's AI portal, hosted inside Penn's secure network, bringing multiple models together &mdash; currently Anthropic's Claude and OpenAI's ChatGPT &mdash; in one chat interface. Free to eligible Penn users, with daily usage credits that vary by model. Requires Penn&rsquo;s on-campus network or the GlobalProtect VPN.</p>
-        <div class="card-spec"><strong>No web search:</strong> Answers draw on model knowledge and the files you provide; bring your own sources.</div>
+        <div class="card-spec"><strong>Web search:</strong> Now available. Treat what it finds as leads, and open every source it cites.</div>
         <div class="card-links">
           <a class="card-link" href="https://pennchat.upenn.edu" target="_blank" rel="noopener">Open PennChat</a>
-          <a class="card-link" href="#pennchat-no-web" onclick="return goToCard('use-cases','pennchat-no-web');">No web search</a>
+          <a class="card-link" href="#pennchat-no-web" onclick="return goToCard('use-cases','pennchat-no-web');">Web search</a>
           <a class="card-link" href="#pennchat-models" onclick="return goToCard('use-cases','pennchat-models');">Which model to use</a>
           <a class="card-link" href="#pennchat-agents" onclick="return goToCard('use-cases','pennchat-agents');">Custom GPTs &amp; agents</a>
           <a class="card-link" href="https://isc.upenn.edu/resources/pennchat-pilot-FAQs" target="_blank" rel="noopener">PennChat FAQ</a>
@@ -1868,7 +1868,7 @@
 
     <div class="tab-jump-bar" role="navigation" aria-label="Page sections">
       <a class="tab-jump-link" href="#sec-working-modes">Working Modes</a>
-      <a class="tab-jump-link" href="#pennchat-no-web">PennChat Limitations</a>
+      <a class="tab-jump-link" href="#pennchat-no-web">PennChat Web Search</a>
       <a class="tab-jump-link featured" href="#which-model">Model Picker &darr;</a>
       <a class="tab-jump-link" href="#claude-models">Which Claude Model</a>
       <a class="tab-jump-link" href="#pennchat-agents">Custom GPTs</a>
@@ -1934,14 +1934,12 @@
     <div id="pennchat-no-web" style="border-left:4px solid var(--red); background:var(--cream); border-radius:0 10px 10px 0; padding:1.4rem 1.75rem; margin-bottom:1.4rem; scroll-margin-top:70px;">
       <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:0.4rem;">
         <span style="font-size:10.5px; font-weight:700; letter-spacing:0.09em; text-transform:uppercase; color:#fff; background:var(--navy); padding:0.22rem 0.65rem; border-radius:999px;">PennChat</span>
-        <h3 style="margin:0; font-family:'EB Garamond',serif; font-size:1.3rem; color:var(--navy); font-weight:500;">It can&rsquo;t search the web</h3>
+        <h3 style="margin:0; font-family:'EB Garamond',serif; font-size:1.3rem; color:var(--navy); font-weight:500;">It can search the web now</h3>
       </div>
-      <p style="margin:0 0 0.9rem;">PennChat has no internet access. Every answer comes from what the model absorbed during training, so it knows nothing about recent events, can&rsquo;t open a link you paste, and can&rsquo;t check whether a case or article it cites actually exists. Web search is on Penn&rsquo;s PennChat roadmap; until it arrives, assume PennChat can&rsquo;t look anything up.</p>
-      <p style="margin:0 0 0.9rem;">Nothing in the interface warns you. Ask PennChat for the latest on something and it will answer confidently from stale training data.</p>
+      <p style="margin:0 0 0.9rem;">PennChat used to answer only from what the model absorbed in training, which meant it knew nothing about recent events and couldn&rsquo;t look anything up. Penn has now turned on web search, which closes its biggest gap. Two habits still matter.</p>
       <ul style="margin:0;">
-        <li><strong>Bring the source to it.</strong> Paste the text or upload the file. PennChat reads what you hand it well; it just won&rsquo;t go find it for you.</li>
-        <li><strong>Go elsewhere when currency matters.</strong> <a href="#card-claude" onclick="return goToCard('getting-started','card-claude');" style="color:var(--navy); text-decoration:underline;">Claude.ai</a> and <a href="#card-chatgpt" onclick="return goToCard('getting-started','card-chatgpt');" style="color:var(--navy); text-decoration:underline;">ChatGPT EDU</a> search the web and cite what they find. Use ChatGPT EDU only within its <a href="#data-risk" onclick="return goToCard('policies','data-risk');">Low and Moderate Risk data approval</a>. Penn&rsquo;s Enterprise Claude is approved for Low and Moderate Risk data, so use a Penn Claude account if you have one; do not move Penn material to a personal Claude account just to get a search.</li>
-        <li><strong>Check every citation.</strong> Asked for authority it doesn&rsquo;t have, a model will often produce something plausible and wrong.</li>
+        <li><strong>Check every citation.</strong> A search result is a lead, not a verified source. Models still misread pages and still produce authority that is plausible and wrong. Open what it cites before you rely on it.</li>
+        <li><strong>Bring the source when you have it.</strong> If the answer should rest on a specific document, paste the text or upload the file. That is still the most reliable way to ground what PennChat tells you.</li>
       </ul>
     </div>
 
@@ -2005,7 +2003,7 @@
         <h3 style="margin:0; font-family:'EB Garamond',serif; font-size:1.3rem; color:var(--navy); font-weight:500;">Coming from custom GPTs?</h3>
       </div>
       <p style="margin:0 0 0.9rem;">PennChat runs on <strong style="color:var(--navy);">LibreChat</strong>, an open platform that does more than trade messages. Its <strong>Agents</strong> feature is the close cousin of ChatGPT's custom GPTs: you give an agent standing <strong>instructions</strong>, attach <strong>knowledge files</strong> it can search across, and use whichever <strong>tools</strong> Penn has enabled. LibreChat supports a code interpreter and OpenAPI <strong>actions</strong>, but that does not establish which features are enabled in PennChat. (Tool availability depends on Penn&rsquo;s current configuration.)</p>
-      <p style="margin:0;">There's no one-click import from ChatGPT, so a custom GPT is rebuilt, not migrated: paste your GPT's instructions into a new agent, re-upload its knowledge files, and recreate its actions as PennChat tools. It's manual, but most of what a custom GPT does carries over. <strong>The exception is browsing:</strong> LibreChat offers a web-search tool, but Penn has not turned it on, so a GPT that relies on looking things up will not work the same way here. Another gap: <strong>you cannot share a PennChat agent with colleagues</strong>, so an agent you build is yours alone for now. Open the <strong>Agent Builder</strong> from the side panel to start &mdash; note that <strong>you have to create the agent before you can attach knowledge files</strong>: fill in the name, instructions, and model, click <strong>Create</strong>, and only then does the file upload become available. <a href="https://www.librechat.ai/docs/features/agents" target="_blank" rel="noopener" style="color:var(--navy); text-decoration:underline;">LibreChat's agent guide &rarr;</a></p>
+      <p style="margin:0;">There's no one-click import from ChatGPT, so a custom GPT is rebuilt, not migrated: paste your GPT's instructions into a new agent, re-upload its knowledge files, and recreate its actions as PennChat tools. It's manual, but most of what a custom GPT does carries over. That now includes browsing, since Penn has turned on PennChat&rsquo;s web search. The gap that remains: <strong>you cannot share a PennChat agent with colleagues</strong>, so an agent you build is yours alone for now. Open the <strong>Agent Builder</strong> from the side panel to start &mdash; note that <strong>you have to create the agent before you can attach knowledge files</strong>: fill in the name, instructions, and model, click <strong>Create</strong>, and only then does the file upload become available. <a href="https://www.librechat.ai/docs/features/agents" target="_blank" rel="noopener" style="color:var(--navy); text-decoration:underline;">LibreChat's agent guide &rarr;</a></p>
     </div>
 
     <div class="divider"></div>
