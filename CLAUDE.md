@@ -12,6 +12,10 @@ The **Penn Carey Law AI Resources portal** — a faculty-facing hub for AI tools
 - **Audience:** Penn Carey Law faculty. (Staff guidance is handled separately by Penn Law ITS.)
 - **Voice:** Polk Wagner's. Keep edits in his voice; faculty-only framing.
 
+## Verify before finishing
+
+Before calling a change done, follow `.claude/skills/verify/SKILL.md` (in Claude Code, the `verify` skill; in Codex, read the file). It runs a checker over every page, then says what to look at by hand.
+
 ## Deploy
 
 **No build step.** Static HTML site served by **GitHub Pages, "Deploy from a branch"** (`main`, root `/`). Push to `main` → live in a minute or two. The custom domain is set by the root `CNAME` file (`resources.pennai.law`); don't delete it. Preview locally by opening `index.html` in a browser.
