@@ -1,5 +1,6 @@
 .superpowers/
-.claude/
+.claude/*
+!.claude/skills/
 # Extracted source bundles (the .zip is the authoritative source)
 docs/files/
 .worktrees/
